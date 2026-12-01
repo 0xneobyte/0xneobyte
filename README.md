@@ -15,3 +15,5 @@ Founder and developer from Sri Lanka, working on AI and developer tools. Current
 ### GitHub Stats
 
 <a href="https://github.com/0xneobyte"><img src="https://github-readme-streak-stats-black-beta.vercel.app/?user=0xneobyte&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub streak stats" /></a>
+
+[![0xneobyte's GitHub stats](https://gitshine.com/card/0xneobyte)](https://gitshine.com/stats/0xneobyte)
